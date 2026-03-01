@@ -1,0 +1,10 @@
+
+dd.txt
+Images
+mlruns
+pkls
+.venv
+__pycache__
+venv_new
+*.csv
+*.db
